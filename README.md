@@ -15,9 +15,9 @@ Weekly learning repository for the three domains documented in the Week 1 progre
 ## Run
 Python:
 ```bash
-python domain-1-ai-data/python_basics.py
-python domain-1-ai-data/conditionals_loops.py
-python domain-1-ai-data/problem_solving.py
+python 1.NVIDIA-AI/python_basics.py
+python 1.NVIDIA-AI/conditionals_loops.py
+python 1.NVIDIA-AI/problem_solving.py
 ```
 
 Java (from repository root):
